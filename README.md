@@ -1,16 +1,22 @@
-## Hi there 👋
+# Xiaoyu Wang
 
-<!--
-**XiaoyuWang-AI/XiaoyuWang-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tongji University · Shanghai, China
 
-Here are some ideas to get you started:
+My research interests include **composed image retrieval (CIR)** and **computer vision**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Education
+
+- **Master’s studies** · Tongji University
+- **Undergraduate studies** · The Chinese University of Hong Kong, Shenzhen
+
+### Composed Image Retrieval
+
+Imagine you have a photo of a lamp and want to find one like it with a blue shade.
+The photo tells the search system what “like it” means. The words tell it what to change.
+In CIR, the system combines these two clues to rank images in an existing collection.
+
+I’m particularly interested in how a model can tell which details to keep when the
+user leaves them unstated. In this example, a blue lamp with a different shape
+might satisfy the words but miss the point of the photo.
+
+[Try the interactive example on my homepage ↗](https://xiaoyuwang-ai.github.io/)
